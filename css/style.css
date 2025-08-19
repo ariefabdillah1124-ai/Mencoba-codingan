@@ -1,0 +1,33 @@
+.container-1{
+    width: 100%;
+    height: auto;
+    display: flex;
+    border: 2px dashed skyblue;
+    /* jarak */
+    gap: 20px;
+    padding: 20px;
+    flex-direction: row;
+    /* row | row-reverse | column | column-reverse */
+}
+    
+
+.item{
+    width: 80px;
+    height: 80px;
+    border: 1px solid black;
+    background-color: yellow;
+}
+    
+
+.container-2{
+    width: 100%;
+    height: auto;
+    display: flex;
+    border: 2px dashed skyblue;
+    /* jarak */
+    gap: 20px;
+    padding: 20px;
+    flex-direction: column;
+    /* row | row-reverse | colum | colum-reverse */
+}
+
